@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Recovery</title>
+    <link rel="stylesheet" href="Recovery.css" />
+  </head>
+  <body>
+    <div class="login-box">
+      <h1>Recover&nbsp;Password</h1>
+      <form method="post" action="Recover">
+        <div class="text-box">
+        <input type="text" placeholder="UserName" name="username" autocomplete="off"/>
+      </div>
+      
+      <select class="que" name="sq">
+        <option >Select Recovery Question</option>
+        <option value="Which is your favourite game">Which is your favourite game?</option>
+        <option value="Which is your favourite song">Which is your favourite song?</option>
+        <option value="Who is your favourite actor">Who is your favourite actor?</option>
+        <option value="What is your hobby">What is your hobby?</option>
+      </select>
+
+      <div class="text-box">
+        <input type="text" placeholder="Answer" name="ans" />
+      </div>
+
+      <input class="btn" type="submit" value="Submit" />
+      </form>
+    </div>
+  </body>
+</html>

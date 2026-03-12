@@ -1,0 +1,93 @@
+@import "https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css";
+* {
+  padding: 0;
+  text-decoration: none;
+  list-style: none;
+  box-sizing: border-box;
+  font-family: georgia, serif;
+}
+body {
+  font: var(--font_9);
+  font-family: Helvetica, "Trebuchet MS", Verdana, sans-serif;
+  font-size: 10px;
+  margin: left 0 right 0;
+  background-color: black;
+}
+.header {
+  top: fixed;
+  background-color: white;
+}
+.nav {
+  height: 80px;
+  width: 100%;
+}
+.container {
+  background: white;
+}
+nav label {
+  display: inline-block;
+  line-height: 80px;
+  margin: 0 5px;
+}
+label.logo {
+  color: black;
+  font-size: 13px;
+  padding: 10px 34px;
+  font-weight: bolder;
+  margin: 0px;
+  font: bolder bolder 1.4em helvetica-w01-bolder, helvetica-w02-bolder,
+    helvetica-lt-w10-bolder, sans-serif;
+  letter-spacing: 5px;
+}
+label.line {
+  color: black;
+  padding: 0px 9px;
+  margin-left: -30px;
+  border-left: solid;
+  font: normal normal normal 12px/1.4em helvetica-w01-bold, helvetica-w02-bold,
+    helvetica-lt-w10-bold, sans-serif;
+  width: 10%;
+  letter-spacing: 3px;
+}
+nav ul {
+  float: right;
+  margin: 39px;
+  padding: 0px 5px;
+  border: 0;
+}
+nav ul li {
+  display: inline-block;
+  margin: 0 5px;
+}
+nav ul li a {
+  color: rgb(0, 0, 0);
+  font-size: 15px;
+  padding: 7px 13px;
+  border-radius: 3px;
+}
+a.active,
+a:hover {
+  background: rgb(0, 0, 0);
+  color: white;
+  transition: 0.5s;
+}
+.one {
+  display: flex;
+}
+
+.simpson img {
+  width: 1495px;
+  height: 1000px;
+}
+
+.backgr img {
+  background-repeat: no-repeat;
+  background-attachment: local;
+  size: 700px;
+  width: 750px;
+  height: 750px;
+}
+.error img {
+  width: 1500px;
+  height: 1500px;
+}

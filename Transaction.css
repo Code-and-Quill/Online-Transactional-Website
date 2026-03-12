@@ -1,0 +1,134 @@
+@import "https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css";
+* {
+  padding: 0;
+  margin: 0;
+  text-decoration: none;
+  list-style-type: none;
+  box-sizing: border-box;
+  font-family: Georgia, serif;
+}
+body {
+  font: var(--font_9);
+  font-family: Helvetica, "Trebuchet MS", Verdana, sans-serif;
+  font-size: 10px;
+  margin: left 0 right 0;
+  background: whitesmoke;
+  background: url(Images/Transaction1.png) no-repeat;
+  background-size: 45%;
+  background-position-y: 70px;
+  background-position-x: 40px;
+}
+
+.header {
+  top: fixed;
+  background-color: white;
+}
+.nav {
+  height: 80px;
+  width: 100%;
+}
+nav label {
+  display: inline-block;
+  line-height: 80px;
+  margin: 0 5px;
+}
+label.logo {
+  color: black;
+  font-size: 13px;
+  padding: 10px 34px;
+  font-weight: bolder;
+  margin: 0px;
+  font: bolder bolder 1.4em helvetica-w01-bolder, helvetica-w02-bolder,
+    helvetica-lt-w10-bolder, sans-serif;
+  letter-spacing: 5px;
+}
+label.line {
+  color: black;
+  padding: 0px 9px;
+  margin-left: -30px;
+  border-left: solid;
+  font: normal normal normal 12px/1.4em helvetica-w01-bold, helvetica-w02-bold,
+    helvetica-lt-w10-bold, sans-serif;
+  width: 10%;
+  letter-spacing: 3px;
+}
+nav ul {
+  float: right;
+  margin: 39px;
+  padding: 0px 5px;
+  border: 0;
+}
+nav ul li {
+  display: inline-block;
+  margin: 0 5px;
+}
+nav ul li a {
+  color: rgb(0, 0, 0);
+  font-size: 15px;
+  padding: 7px 13px;
+  border-radius: 3px;
+}
+a.active,
+a:hover {
+  background: rgb(0, 0, 0);
+  color: white;
+  transition: 0.5s;
+}
+.btn {
+  width: 100%;
+  background: none;
+  border: 2px solid black;
+  color: white;
+  padding: 5px;
+  font-size: 20px;
+  cursor: pointer;
+  margin: 12px;
+  background: black;
+  font-family: Georgia, serif;
+  border-radius: 20px;
+}
+.transaction-box {
+  width: 300px;
+  position: absolute;
+  top: 50%;
+  left: 65%;
+  transform: translate(-50%, -50%);
+  color: black;
+}
+.transaction-box h1 {
+  font-family: Georgia, serif;
+  border-bottom: 3px solid black;
+  padding-bottom: 5px;
+  width: 100%;
+  margin-left: 8px;
+  font-size: 40px;
+}
+.text-box,
+.num-box {
+  width: 300px;
+  overflow: visible;
+  font-size: 20px;
+  padding: 25px;
+  margin: 8px;
+  border-bottom: 2px solid;
+  border-radius: 20px;
+}
+.text-box i,
+.num-box i {
+  width: 30px;
+  float: left;
+  text-align: left;
+}
+.text-box input,
+.num-box input {
+  border: none;
+  outline: none;
+  background: none;
+  color: black;
+  font-size: 18px;
+  width: 90%;
+  float: left;
+  margin: 0 10px;
+  height: 14px;
+  font-family: Georgia, serif;
+}

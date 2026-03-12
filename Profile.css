@@ -1,0 +1,145 @@
+@import "https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css";
+* {
+  padding: 0;
+  margin: 0;
+  text-decoration: none;
+  list-style-type: none;
+  box-sizing: border-box;
+  font-family: Georgia, serif;
+}
+body {
+  font: var(--font_9);
+  font-family: Helvetica, "Trebuchet MS", Verdana, sans-serif;
+  font-size: 10px;
+  margin: left 0 right 0;
+  background: whitesmoke;
+  background-size: 1400px;
+}
+.header {
+  top: fixed;
+  background-color: white;
+}
+.nav {
+  height: 80px;
+  width: 100%;
+}
+.container {
+  background: url(Images/Profile.webp);
+}
+nav label {
+  display: inline-block;
+  line-height: 80px;
+  margin: 0 5px;
+}
+label.logo {
+  color: black;
+  font-size: 13px;
+  padding: 10px 34px;
+  font-weight: bolder;
+  margin: 0px;
+  font: bolder bolder 1.4em helvetica-w01-bolder, helvetica-w02-bolder,
+    helvetica-lt-w10-bolder, sans-serif;
+  letter-spacing: 5px;
+}
+label.line {
+  color: black;
+  padding: 0px 9px;
+  margin-left: -30px;
+  border-left: solid;
+  font: normal normal normal 12px/1.4em helvetica-w01-bold, helvetica-w02-bold,
+    helvetica-lt-w10-bold, sans-serif;
+  width: 10%;
+  letter-spacing: 3px;
+}
+nav ul {
+  float: right;
+  margin: 39px;
+  padding: 0px 5px;
+  border: 0;
+}
+nav ul li {
+  display: inline-block;
+  margin: 0 5px;
+}
+nav ul li a {
+  color: rgb(0, 0, 0);
+  font-size: 15px;
+  padding: 7px 13px;
+  border-radius: 3px;
+}
+a.active,
+a:hover {
+  background: rgb(0, 0, 0);
+  color: white;
+  transition: 0.5s;
+}
+.sidebar {
+  width: 345px;
+  position: fixed;
+  left: 0;
+  top: 0;
+  height: 100%;
+  background: black;
+}
+.sidebar-menu li {
+  width: 100%;
+  margin-bottom: 1.7rem;
+  padding-left: 2rem;
+}
+.sidebar-menu a {
+  display: block;
+  color: white;
+  font-size: 1.2rem;
+}
+.sidebar-menu a span:first-child {
+  font-size: 1.5rem;
+  padding-right: 1rem;
+}
+.sidebar-menu {
+  margin-top: 50px;
+}
+#nav-toggle:checked + .sidebar {
+  width: 70px;
+}
+#nav-toggle:checked + .sidebar li a span:last-child {
+  display: none;
+}
+main {
+  margin-top: 85px;
+  padding: 2rem 1.5rem;
+  background: #f1f5f9;
+  min-height: calc(100vh - 90px);
+}
+.cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-gap: 2rem;
+  margin-left: 10%;
+  margin-right: 10%;
+  margin-top: 1rem;
+}
+.card-single {
+  display: flex;
+  justify-content: space-between;
+  background: #fff;
+  padding: 2rem;
+  border-radius: 2px;
+}
+.card-single span:first-child {
+  font-size: 3rem;
+}
+#nav-toggle {
+  margin-top: 3%;
+  margin-left: 5%;
+  display: none;
+}
+.fa,
+.fas {
+  color: white;
+  font-weight: 900;
+}
+.btn {
+  color: #fff;
+  margin-left: 50%;
+  background: rgb(0, 0, 0);
+}

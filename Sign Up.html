@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Registration</title>
+    <link rel="stylesheet" href="Sign Up.css" />
+  </head>
+  <body>
+   <form method="post" action="Register">
+    <div class="register-box">
+      <h1>Create&nbsp;an&nbsp;Account</h1>
+      <div class="text-box">
+       
+        <input type="text" placeholder="Name" name="username" required autocomplete="off" />
+      </div>
+      
+       <div class="text-box">
+        <input type="text" placeholder="Email" name="emailid" required autocomplete="off"/>
+      </div>
+
+      <div class="num-box">
+        <input type="number" placeholder="Mobile Number" name="mobile" required autocomplete="off"/>
+      </div>
+
+      <div class="num-box">
+        <input type="number" placeholder="Balance" name="balance" required autocomplete="off"/>
+      </div>
+
+      <div class="text-box">
+        <input type="password" placeholder="Password" name="password" required />
+      </div>
+
+      <div class="text-box">
+        <input
+          type="password"
+          placeholder="Confirm Password"
+          name="Cpass"
+          autocomplete="off"
+        />
+      </div>
+      <select class="bank" name="bank" required>
+        <option value="select bank">Select Bank</option>
+        <option value="hdfc">HDFC</option>
+        <option value="sbi">SBI</option>
+        <option value="city bank">City Bank</option>
+        <option value="pnb">PNB</option>
+        <option value="icici">ICICI</option>
+        <option value="lic">LIC</option>
+      </select>
+      <select class="que" name="sq" required>
+        <option value="recovery">Select Recovery Question</option>
+        <option value="Which is your favourite game">Which is your favourite game?</option>
+        <option value="Which is your favourite song">Which is your favourite song?</option>
+        <option value="Who is your favourite actor">Who is your favourite actor?</option>
+        <option value="What is your hobby">What is your hobby?</option>
+      </select>
+      <div class="text-box">
+        <input type="text" placeholder="Answer" name="ans" autocomplete="off"/>
+      </div>
+
+      <input class="btn" type="submit" value="Register"/>
+   
+     
+      <a href="Login.html">Login</a>
+    </div>
+     </form>
+  </body>
+</html>

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Transaction</title>
+    <link rel="stylesheet" href="Transaction.css" />
+  </head>
+  <div class="container">
+    <div class="navigation">
+      <nav style="background: white">
+        <label class="logo">FLASHPAY</label>
+        <label class="line">MAKING PAYMENTS&nbsp;EASIER</label>
+        <ul>
+          <li><a href="About.html">About</a></li>
+          <li><a href="home.html">Home</a></li>
+          <li><a href="Profile.html">Users</a></li>
+          <li>
+            <a class="active" href="Transation.html">Transaction</a>
+          </li>
+          <li><a href="Contactus.html">Contact us</a></li>
+          <li>
+            <a href="logout.jsp">Log Out</a>
+            <i
+              class="fa fa-user-circle"
+              style="font-size: 36px; color: #000"
+            ></i>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+  <body>
+ 
+    <div class="transaction-box">
+      <h1>Enter Details</h1>
+       <form  action="Transfer.jsp">
+      <div class="text-box">
+        <input
+          type="text"
+          required
+          placeholder="From Account*"
+          name="fromacc"
+          value=""
+        />
+      </div>
+      <div class="text-box">
+        <input
+          type="text"
+          required
+          placeholder="To Account*"
+          name="toacc"
+          value=""
+        />
+      </div>
+      <div class="num-box">
+        <input type="number" required placeholder="Amount*" name="amt" value="" />
+      </div>
+      <div class="text-box">
+        <input type="text" placeholder="Details" name="det" value="" />
+      </div>
+      <input class="btn" type="submit" value="Submit" />
+      </form>
+    </div>
+   
+  </body>
+</html>
